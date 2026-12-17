@@ -38,7 +38,7 @@ if __name__ == '__main__':
     parser.add_argument('--model_name', default='MEMDLNet_10stg')
     parser.add_argument('--data_dir', required=True)
     parser.add_argument('--mode', default='train', choices=['train', 'test'])
-    parser.add_argument('--geometry', default='brainweb', choices=['brainweb', 'sysu_child', 'cmpanet'])
+    parser.add_argument('--geometry', default='brainweb', choices=['brainweb', 'sysu_child'])
     parser.add_argument('--data_format', default='h5', choices=['h5', 'npy'])
     parser.add_argument('--dose', default='D50', help='filename suffix after input')
     parser.add_argument('--pet_max', type=float, default=None, help='default: 10 for HDF5, 1 for normalized NPY')
